@@ -6,13 +6,17 @@
     display: flex;
     justify-content: space-around;
     padding-top: 25px;
-    border-bottom: 1px solid grey;
-    background-color: #1B3A88;
+    /* border-bottom: 1px solid grey; */
+    background: linear-gradient(
+        to right,
+        #1E4298 0%,
+        #0B1120 25%,
+        #0B1120 75%,
+        #493B95 100%
+    );
 
 }
-.HeadFirst{
-    background-color: #1B3A88;
-}
+
 #FontI{
     font-family: "Helvetica Neue", HelveticaNeue, "Helvetica Neue CY", Helvetica, Arial, sans-serif;
     font-weight: 700;
@@ -291,7 +295,7 @@
     padding-top: 80px;
     padding-left: 120px;
     background-color: #0B1120;
-    height: 700px;
+    height: 1200px;
 }
 .nexora_div{
     display: flex;
@@ -367,4 +371,7 @@
     font-size: 1rem;
     color: rgb(121, 117, 117);
     word-spacing: 0.2rem;
+}
+#nexa{
+    margin-top: 100px;
 }

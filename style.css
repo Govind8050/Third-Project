@@ -44,10 +44,79 @@
 .HeaderDiv a{
     color: rgb(121, 117, 117);
     text-decoration: none;
-    transition: transform ease 2s;
+    transition: transform 0.3 ease;
 }
 .HeaderDiv a:hover{
     text-decoration: underline;
-    text-decoration-color: #3595E0;
-    transform: translateX(-4);
+    text-decoration-color: #8d35e0;
+    text-decoration-thickness:2px;
+    transform: translateX(-12);
+    color: white;
+}
+.HeadThird button{
+    height: 40px;
+    width: 120px;
+    border-radius: 18px;
+    background-color: #09AED6;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+
+}
+.HeadThird button:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px #09AED6;
+}
+.SecondDiv{
+    padding-top: 70px;
+    padding-left: 120px;
+    border-bottom: 1px solid grey;
+    background-color: #174A94;
+    height: 700px;
+}
+#PElem{
+    border: 1px solid #1465A3;
+    border-radius: 20px;
+    padding-left: 10px;
+    width: 350px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    color: #07B0D0;
+    background-color: #174A94;
+}
+#PElem i{
+    display: inline-block;
+    /* width: 20px; */
+    animation: zoomshadow 2s infinite linear;
+    border-radius: 50%;
+}
+
+@keyframes zoomshadow {
+    0%{
+        transform: scale(0.3);
+        box-shadow: 0 0 0 0 #06B6D4;
+        opacity: 1;
+    }
+    100%{
+        transform: scale(0.3);
+        box-shadow: 0 0 0 20px #06B6D4;
+    }
+
+}
+.contentPart h2{
+    font-size: 4rem;
+    color: white;
+    font-family: 'Poppins', sans-serif;;
+    margin-top: 30px;
+    font-weight: bolder;
+    letter-spacing: 0.10rem;
+}
+#AISolution{
+    margin: 0 auto;
+    letter-spacing: 0.15rem;
+    color: rgb(91,124,234);
+    width: 44ch;
 }

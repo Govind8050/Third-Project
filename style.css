@@ -63,6 +63,7 @@
     font-size: 1rem;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
+    border: 1px solid grey;
 
 }
 .HeadThird button:hover{
@@ -114,9 +115,21 @@
     font-weight: bolder;
     letter-spacing: 0.10rem;
 }
+#FirstELem{
+    color: rgb(190, 176, 176) ;
+    font-size: 1.2rem;
+    font-family:'Inter' sans-serif;
+    margin-top: 15px;
+}
 #AISolution{
     margin: 0 auto;
     letter-spacing: 0.15rem;
     color: rgb(91,124,234);
     width: 44ch;
+}
+
+#BtnPJ{
+    height: 40px;
+    width: 120px;
+    margin-top: 25px;
 }

@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.HeaderDiv{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 25px;
+    border-bottom: 1px solid grey;
+    background-color: #1B3A88;
+
+}
+.HeadFirst{
+    background-color: #1B3A88;
+}
+#FontI{
+    font-family: "Helvetica Neue", HelveticaNeue, "Helvetica Neue CY", Helvetica, Arial, sans-serif;
+    font-weight: 700;
+    display: flex;
+    gap: 10px;
+    font-size: 1.8rem;
+    color: white;
+}
+#FontII{
+    /* border: 2px solid blue; */
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 37px;
+    width: 35px;
+    font-size: 1rem;
+    color: white;
+    background-color: #1491DF;
+}
+#elem{
+    color: #0F89BB;
+}
+
+.HeadSecond{
+    display: flex;
+    gap: 20px;
+}
+.HeaderDiv a{
+    color: rgb(121, 117, 117);
+    text-decoration: none;
+    transition: transform ease 2s;
+}
+.HeaderDiv a:hover{
+    text-decoration: underline;
+    text-decoration-color: #3595E0;
+    transform: translateX(-4);
+}
